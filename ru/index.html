@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--
+    Nothing inline runs, and the only thing loaded from another server is the Umami counter of visits (no cookies):
+    its script from cloud.umami.is, its reports to gateway.umami.is. It counts only on the published page, keeps the
+    part of the address after # and ? out of its reports and skips browsers that ask not to be tracked. The invitation
+    page (join/) has no counter at all: an invitation lives in its address.
+  -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self' https://cloud.umami.is; connect-src 'self' https://gateway.umami.is; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="63b7cb24-1307-412c-9787-61794027a8fd"
+          data-domains="golether.github.io" data-do-not-track="true" data-exclude-search="true" data-exclude-hash="true"></script>
+  <title>Golether: делитесь моментами вместе</title>
+  <meta name="description" content="Golether — бесплатная программа для совместного просмотра фильмов и фотографий: у всех один кадр в один момент. Камеры, голос, чат, реакции и рисование поверх кадра.">
+  <!-- Proves to Google Search Console that the site is ours; it stays for as long as the site is verified. -->
+  <meta name="google-site-verification" content="hd9SFn5i7Vh2RfTlSU_lRHpvZfxgOEeLi7VS2hoTwFg">
+  <meta property="og:title" content="Golether: делитесь моментами вместе">
+  <meta property="og:description" content="Golether — бесплатная программа для совместного просмотра фильмов и фотографий: у всех один кадр в один момент. Камеры, голос, чат, реакции и рисование поверх кадра.">
+  <meta property="og:image" content="https://golether.github.io/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- The application for search engines and assistants; the other languages get their own description when
+       the page is published (Scripts/Pages/build-pages.mjs). -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Golether",
+    "description": "Golether — бесплатная программа для совместного просмотра фильмов и фотографий: у всех один кадр в один момент. Камеры, голос, чат, реакции и рисование поверх кадра.",
+    "url": "https://golether.github.io/ru/",
+    "applicationCategory": "MultimediaApplication",
+    "applicationSubCategory": "Watch together",
+    "operatingSystem": "Windows, Linux, macOS, Android",
+    "isAccessibleForFree": true,
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+    "downloadUrl": "https://github.com/Golether/Golether/releases/latest",
+    "image": "https://golether.github.io/assets/og.png",
+    "softwareHelp": {
+      "@type": "CreativeWork",
+      "url": "https://github.com/Golether/Golether/blob/main/Docs/Ru/UserGuide.md"
+    },
+    "sameAs": [
+      "https://github.com/Golether/Golether"
+    ],
+    "inLanguage": "ru",
+    "softwareVersion": "0.5.2"
+  }
+  </script>
+  <link rel="icon" href="../assets/golether.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="canonical" href="https://golether.github.io/ru/">
+  <meta property="og:url" content="https://golether.github.io/ru/">
+  <link rel="alternate" hreflang="en" href="https://golether.github.io/">
+  <link rel="alternate" hreflang="de" href="https://golether.github.io/de/">
+  <link rel="alternate" hreflang="es" href="https://golether.github.io/es/">
+  <link rel="alternate" hreflang="fr" href="https://golether.github.io/fr/">
+  <link rel="alternate" hreflang="pt" href="https://golether.github.io/pt/">
+  <link rel="alternate" hreflang="ru" href="https://golether.github.io/ru/">
+  <link rel="alternate" hreflang="x-default" href="https://golether.github.io/">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="../"><img src="../assets/golether.svg" alt=""><span>gole<b>ther</b></span></a>
+      <nav>
+        <a class="hide-small" href="#join" data-t="nav.join">Как войти</a>
+        <a class="hide-small" href="#host" data-t="nav.host">Как пригласить</a>
+        <a href="#download" data-t="nav.download">Скачать</a>
+        <!--
+          The browser version, in the colour of the brand. A narrow header has room for the download alone, so there
+          it leaves the header; the hero always offers it, under the download on a phone.
+        -->
+        <a class="try hide-small" href="../watch/" data-t="nav.try" data-umami-event="try-online" data-umami-event-place="header">Попробовать онлайн</a>
+        <!-- The language picker: languages.js fills it in; without scripts the page simply stays in English. -->
+        <div class="lang" data-root="../" aria-label="Language"></div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="wrap">
+        <h1 data-t="hero.title">Делитесь моментами <em>вместе</em><br>где бы вы ни были</h1>
+        <p class="lead" data-t="hero.lead"><span>Кино и фотографии: один кадр у всех в один момент, даже за тысячи километров.</span> <span>Камеры, голос, реакции и рисование поверх кадра — в одном окне.</span></p>
+        <div class="actions">
+          <a class="btn accent" id="hero-download" href="#download"><span data-t="hero.download">Скачать Golether</span></a>
+          <a class="btn try" href="../watch/" data-t="nav.try" data-umami-event="try-online" data-umami-event-place="hero">Попробовать онлайн</a>
+          <a class="btn" href="#join" data-t="hero.how">У меня есть приглашение</a>
+        </div>
+        <div class="version"><span data-t="hero.free">Бесплатно, с открытым кодом · Windows, Linux, macOS и браузер · скоро Android</span></div>
+
+        <!--
+          One session on two devices, taken at the same moment: the window of a computer on a monitor and, in front of
+          it, a phone. The frames are drawn here, not in the pictures, so they stay sharp and the pictures can change.
+        -->
+        <div class="shot">
+          <div class="monitor">
+            <img src="../assets/shot-desktop.jpg" width="1600" height="968" alt="Golether на компьютере: фильм в плеере, участники и чат справа" data-t-alt="hero.shot">
+          </div>
+          <div class="phone">
+            <p class="same"><i></i><span data-t="hero.same">Один кадр на всех экранах</span></p>
+            <img src="../assets/shot-android.jpg" width="1000" height="462" alt="Golether на телефоне Android: тот же кадр того же фильма в тот же момент" data-t-alt="hero.shot.phone">
+          </div>
+        </div>
+
+        <!-- Two viewers, one moment: the playheads of Mike and Kate of the pictures above run together. -->
+        <div class="sync" aria-hidden="true">
+          <div class="sync-rows">
+            <span class="who who-a">M</span>
+            <span class="who who-b">K</span>
+          </div>
+          <div class="sync-rows track-rows">
+            <span class="track"><i></i></span>
+            <span class="track"><i></i></span>
+          </div>
+          <span data-t="hero.sync">синхронно</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Who the app serves: the same screen for friends, learning, reviewing a recording and showing photos. -->
+    <section id="uses" class="alt">
+      <div class="wrap">
+        <p class="eyebrow" data-t="uses.eyebrow">Кому пригодится</p>
+        <h2 data-t="uses.title">Не только для вечера кино</h2>
+        <p class="sub" data-t="uses.sub">Когда нескольким людям нужно видеть одно и то же в один момент.</p>
+        <div class="cards four">
+          <div class="card"><div class="icon" aria-hidden="true">🍿</div><h3 data-t="uses.1.title">Друзья и семья</h3><p data-t="uses.1.text">Кино по вечерам или фото из поездки с теми, кто живёт в другом городе.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">🎓</div><h3 data-t="uses.2.title">Обучение</h3><p data-t="uses.2.text">Репетитор разбирает фильм с учеником: у каждого свои субтитры и звуковая дорожка, а важный момент можно обвести прямо на кадре.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">🏆</div><h3 data-t="uses.3.title">Разбор записей</h3><p data-t="uses.3.text">Тренер с командой смотрит запись игры: пауза и перемотка срабатывают у всех сразу, а схему розыгрыша можно нарисовать поверх кадра.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">📷</div><h3 data-t="uses.4.title">Работа с фото</h3><p data-t="uses.4.text">Фотограф показывает клиенту съёмку: листайте вместе или приближайте детали каждый у себя. Место съёмки и данные камеры в копии не уходят.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="join">
+      <div class="wrap">
+        <p class="eyebrow" data-t="join.eyebrow">Вас пригласили</p>
+        <h2 data-t="join.title">Четыре шага до сеанса</h2>
+        <p class="sub" data-t="join.sub">Нужен только Golether на компьютере и ссылка, которую прислал друг.</p>
+        <ol class="steps">
+          <li>
+            <h3 data-t="join.1.title">Нажмите на ссылку</h3>
+            <p data-t="join.1.text">Браузер спросит, открыть ли Golether. Соглашайтесь.</p>
+          </li>
+          <li>
+            <h3 data-t="join.2.title">Подтвердите вход</h3>
+            <p data-t="join.2.text">Golether покажет название сеанса и того, кто вас зовёт. Нажмите «Войти».</p>
+          </li>
+          <li>
+            <h3 data-t="join.3.title">Сверьте код</h3>
+            <p data-t="join.3.text">У вас и у ведущего на экране одни и те же три слова и число. Назовите их друг другу вслух.</p>
+            <div class="code" aria-hidden="true"><span data-t="code.1">клён</span><span data-t="code.2">река</span><span data-t="code.3">камень</span><span>42</span></div>
+          </li>
+          <li>
+            <h3 data-t="join.4.title">Наслаждайтесь</h3>
+            <p data-t="join.4.text">Ведущий впускает вас, и фильм или фотографии появляются у всех в один момент.</p>
+          </li>
+        </ol>
+        <p class="note" data-t="join.note"><b>Ссылка не открыла приложение?</b> Попросите у ведущего <b>ключ</b>: скопируйте его, откройте Golether, вставьте в поле «Приглашение» и нажмите «Подключиться». Ссылка действует 15 минут, ключ — до часа; по одному приглашению может войти вся компания.</p>
+      </div>
+    </section>
+
+    <section id="host" class="alt">
+      <div class="wrap">
+        <p class="eyebrow" data-t="host.eyebrow">Вы приглашаете</p>
+        <h2 data-t="host.title">Покажите фильм или фотографии</h2>
+        <p class="sub" data-t="host.sub">Фильм и фотографии остаются на вашем компьютере и идут к гостям напрямую.<br>Вместе смотрят до пяти человек.</p>
+        <ol class="steps three">
+          <li>
+            <h3 data-t="host.1.title">Выберите, что показать</h3>
+            <p data-t="host.1.text">Нажмите «Создать сеанс» и выберите фильм, фотографию или целую папку. На серверы ничего не загружается.</p>
+          </li>
+          <li>
+            <h3 data-t="host.2.title">Отправьте приглашение</h3>
+            <p data-t="host.2.text">Нажмите «Пригласить», скопируйте ссылку и отправьте её в общий чат. По одной ссылке войдут все.</p>
+          </li>
+          <li>
+            <h3 data-t="host.3.title">Впустите гостей</h3>
+            <p data-t="host.3.text">Сверьте код с гостем голосом, впустите его и нажмите «Пуск».</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="why">
+      <div class="wrap">
+        <p class="eyebrow" data-t="why.eyebrow">Почему Golether</p>
+        <h2 data-t="why.title">Как на одном диване</h2>
+        <p class="sub" data-t="why.sub">Всё для вечера вместе помещается в одном окне.</p>
+        <div class="cards">
+          <div class="card"><div class="icon" aria-hidden="true">⏯️</div><h3 data-t="why.1.title">Кадр в кадр</h3><p data-t="why.1.text">Пуск, пауза и перемотка работают сразу у всех, кто бы ни нажал кнопку.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">🖼️</div><h3 data-t="why.7.title">И кино, и фото</h3><p data-t="why.7.text">Покажите фильм или целую папку с фотографиями. Листайте альбом вместе или откройте фото только у себя и приблизьте деталь.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">✏️</div><h3 data-t="why.8.title">Рисование поверх кадра</h3><p data-t="why.8.text">Обведите деталь прямо на кадре фильма или на фото: линию видят все, и у каждого свой цвет.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">😂</div><h3 data-t="why.9.title">Реакции и чат</h3><p data-t="why.9.text">Смайлы проплывают поверх кадра с именем отправителя, а чат — тут же, рядом.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">🙂</div><h3 data-t="why.3.title">Лица и голоса</h3><p data-t="why.3.text">Камера и голос каждого рядом с кадром, с подавлением эха и своей громкостью для каждого участника.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">💬</div><h3 data-t="why.5.title">Свои субтитры и озвучка</h3><p data-t="why.5.text">Субтитры и звуковую дорожку каждый выбирает сам, независимо от остальных.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">🎞️</div><h3 data-t="why.2.title">Исходное качество</h3><p data-t="why.2.text">Фильм не пережимается в мутную трансляцию: все смотрят файл таким, какой он есть.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">🔒</div><h3 data-t="why.4.title">Только свои</h3><p data-t="why.4.text">Соединение зашифровано и идёт напрямую между вами. Без одобрения ведущего никто не войдёт, а место съёмки и камера на фото по умолчанию остаются у вас.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">🎁</div><h3 data-t="why.6.title">Бесплатно навсегда</h3><p data-t="why.6.text">Открытый исходный код. Без регистрации, рекламы и подписок.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="alt">
+      <div class="wrap">
+        <p class="eyebrow" data-t="dl.eyebrow">Скачать</p>
+        <h2 data-t="dl.title">Установите Golether</h2>
+        <p class="sub" data-t="dl.sub">У всех, кто смотрит вместе, должна быть одна версия.<br>Об обновлениях приложение сообщит само.</p>
+        <div class="downloads">
+          <div class="download" data-os="windows">
+            <h3>Windows</h3>
+            <div class="meta"></div>
+            <p class="hint" data-t="dl.windows">Установщик для Windows 10 и новее. Ссылки-приглашения открывают приложение сами.</p>
+            <a class="btn accent" href="https://github.com/Golether/Golether/releases/latest" data-field="url" data-umami-event="download" data-umami-event-package="windows" data-umami-event-place="card" data-t="dl.button">Скачать</a>
+            <a class="other" href="https://github.com/Golether/Golether/releases/latest" data-field="zip" data-umami-event="download" data-umami-event-package="windows-zip" data-umami-event-place="card" data-t="dl.windows.other">или переносной архив .zip</a>
+          </div>
+          <div class="download" data-os="linux">
+            <h3>Linux</h3>
+            <div class="meta"></div>
+            <p class="hint" data-t="dl.linux">Пакет для Ubuntu, Debian и родственных систем: вместе с ним система поставит компоненты для видео и камер.</p>
+            <a class="btn accent" href="https://github.com/Golether/Golether/releases/latest" data-field="deb" data-umami-event="download" data-umami-event-package="linux-deb" data-umami-event-place="card" data-t="dl.button">Скачать</a>
+            <a class="other" href="https://github.com/Golether/Golether/releases/latest" data-field="url" data-umami-event="download" data-umami-event-package="linux-archive" data-umami-event-place="card" data-t="dl.linux.other">или архив .tar.gz</a>
+          </div>
+          <div class="download" data-os="macos">
+            <h3>macOS</h3>
+            <div class="meta"></div>
+            <p class="hint" data-t="dl.macos">Архив для Mac на Apple silicon, macOS 14 и новее.</p>
+            <a class="btn accent" href="https://github.com/Golether/Golether/releases/latest" data-field="url" data-umami-event="download" data-umami-event-package="macos" data-umami-event-place="card" data-t="dl.button">Скачать</a>
+            <a class="other" href="https://github.com/Golether/Golether/releases/latest" data-field="intel" data-umami-event="download" data-umami-event-package="macos-intel" data-umami-event-place="card" data-t="dl.macos.other">или для Mac на Intel</a>
+          </div>
+          <!-- Not released yet: the card says so instead of offering a download. -->
+          <div class="download soon" data-os="android">
+            <h3>Android</h3>
+            <div class="meta"></div>
+            <p class="hint" data-t="dl.android">Приложение для телефона: подключайтесь к сеансу с компьютера или проведите свой — до трёх человек.</p>
+            <span class="btn" data-t="dl.soon">Скоро</span>
+            <!-- An empty line in place of the second way of the other cards, so the button stands level with theirs. -->
+            <span class="other" aria-hidden="true">&nbsp;</span>
+          </div>
+        </div>
+        <p class="online" data-t="dl.online">Не хотите ничего устанавливать? <a href="../watch/" data-umami-event="try-online" data-umami-event-place="downloads">Попробуйте Golether онлайн</a>, прямо в браузере.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span data-t="foot.license">Golether — свободная программа под лицензией GPL-3.0-or-later.</span>
+      <span>
+        <a href="https://github.com/Golether/Golether" data-t="foot.source">Исходный код</a> ·
+        <a id="guide-link" href="https://github.com/Golether/Golether/blob/main/Docs/Ru/UserGuide.md" data-t="foot.guide">Руководство</a> ·
+        <a id="privacy-link" href="https://github.com/Golether/Golether/blob/main/Docs/Ru/Privacy.md" data-t="foot.privacy">Конфиденциальность</a> ·
+        <a href="https://github.com/Golether/Golether/releases" data-t="foot.releases">Все выпуски</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="../assets/languages.js"></script>
+  <script src="../assets/site.js"></script>
+</body>
+</html>

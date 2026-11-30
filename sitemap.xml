@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://golether.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://golether.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://golether.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://golether.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://golether.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://golether.github.io/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://golether.github.io/ru/"/>
+  </url>
+  <url>
+    <loc>https://golether.github.io/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://golether.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://golether.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://golether.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://golether.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://golether.github.io/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://golether.github.io/ru/"/>
+  </url>
+  <url>
+    <loc>https://golether.github.io/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://golether.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://golether.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://golether.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://golether.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://golether.github.io/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://golether.github.io/ru/"/>
+  </url>
+  <url>
+    <loc>https://golether.github.io/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://golether.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://golether.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://golether.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://golether.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://golether.github.io/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://golether.github.io/ru/"/>
+  </url>
+  <url>
+    <loc>https://golether.github.io/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://golether.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://golether.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://golether.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://golether.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://golether.github.io/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://golether.github.io/ru/"/>
+  </url>
+  <url>
+    <loc>https://golether.github.io/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://golether.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://golether.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://golether.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://golether.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://golether.github.io/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://golether.github.io/ru/"/>
+  </url>
+</urlset>
